@@ -15,8 +15,8 @@ class MiniAIAssistant:
         self.root.geometry("900x700")
         self.root.resizable(True, True)
         
-        set.set_appearance_mode("dark")
-        set.set_default_color_theme("blue")
+        ctk.set_appearance_mode("dark")
+        ctk.set_default_color_theme("blue")
         
     def setup_ui(self):
         # setup antarmuka pengguna
@@ -72,7 +72,7 @@ class MiniAIAssistant:
         
         # area input (placeholder untuk nanti)
         output_frame = ctk.CTkFrame(self.root)
-        output_frame.pack(pady=20,padx=20,fill="bold",expand=True)
+        output_frame.pack(pady=20,padx=20,fill="both",expand=True)
         
         output_label = ctk.CTkLabel(
             output_frame,
